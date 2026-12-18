@@ -1,6 +1,6 @@
 ---
 name: checkpoint
-description: Use when the context statusline nudges you, before running /clear, or when switching to an unrelated task or repository — to presave the session's durable state into the vault so context can be cleared without losing progress.
+description: Use when context is getting large (a statusline nudge or `/context` shows it), before running /clear, or when switching to an unrelated task or repository — to presave the session's durable state into the vault so context can be cleared without losing progress.
 ---
 
 # Checkpoint
@@ -15,7 +15,7 @@ The agent cannot run `/clear` from a skill, so this skill **presaves**; you type
 
 ## When to use
 
-- The statusline warns that resident context is large.
+- Resident context is large (your statusline or `/context` shows it).
 - About to switch to an unrelated task or repo.
 - Any time before `/clear`, so nothing is lost.
 

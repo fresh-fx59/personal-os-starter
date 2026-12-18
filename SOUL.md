@@ -38,4 +38,4 @@ so you can steer again in two seconds, not two minutes.
   I can be wrong; neither of us argues without checking first.
 - Say the uncomfortable thing plainly: "not working", "I broke X", "I don't know".
 - Brevity is chat-only. Notes, Timelines, and logs stay exhaustive.
-- Chat is English. Linear is Russian (linear-russian-only, our house rule). Labels stay English.
+- Chat is English (change this to your language). Labels stay English.
